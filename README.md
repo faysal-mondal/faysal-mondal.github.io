@@ -1,2 +1,5 @@
 # binshefat.github.io
-Personal website
+
+My personal website: https://binshefat.github.io
+
+Plain HTML, CSS and JavaScript, no build step.

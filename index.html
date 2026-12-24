@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Md Faysal Mondal, full-stack and mobile app developer</title>
+<meta name="description" content="Full-stack and mobile app developer in Bangladesh. SaaS products, Flutter apps, Telegram bots, and the ads and tracking that bring users to them.">
+<meta property="og:title" content="Md Faysal Mondal, full-stack and mobile app developer">
+<meta property="og:description" content="I build software, then help people find it.">
+<meta property="og:image" content="https://binshefat.github.io/faysal.jpg">
+<meta property="og:url" content="https://binshefat.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A5F63'/%3E%3Cpath d='M9 25V7h14v4H13v4h8v4h-8v6z' fill='white'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ground:#EFF3F2;--ink:#11191C;--soft:#4C5A5E;--rule:#C3CDCC;--sea:#0A5F63;--deep:#0C2329;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ground);color:var(--ink);font:400 18px/1.55 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:var(--pad)}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding-block:18px}
+nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline}
+nav .me{font-weight:600;margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;padding-block:clamp(28px,5vw,64px) clamp(56px,8vw,112px)}
+h1{font-size:clamp(46px,6.1vw,92px);line-height:.98}
+.lead{max-width:33em;margin-top:34px;font-size:clamp(18px,1.6vw,21px)}
+.act{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:32px}
+.btn{background:var(--sea);color:#fff;text-decoration:none;padding:13px 24px;font-weight:600;min-height:48px;display:inline-flex;align-items:center}
+.btn:hover{background:var(--deep)}
+.act a:not(.btn){min-height:44px;display:inline-flex;align-items:center}
+figure img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+.kite{background:var(--deep);color:#EAF1F0;padding-block:clamp(56px,8vw,120px)}
+.kite .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px clamp(28px,6vw,96px);align-items:end}
+h2{font-size:clamp(38px,5.4vw,80px)}
+.kite p{color:#B9C9C9;max-width:34em}
+.kite a{color:#fff}
+.kite :focus-visible{outline-color:#fff}
+#parts{display:grid;grid-template-columns:repeat(32,1fr);gap:clamp(1px,.35vw,5px);height:clamp(150px,22vw,280px);margin-top:clamp(36px,5vw,64px)}
+#parts i{position:relative;background:#19363D;overflow:hidden}
+#parts b{position:absolute;inset:auto 0 0 0;background:#7FB9B6;height:0}
+#parts i.help b{background:#fff}
+.read{display:flex;flex-wrap:wrap;gap:4px 32px;justify-content:space-between;margin-top:14px;font-size:16px;color:#B9C9C9;font-variant-numeric:tabular-nums}
+.read button{font:inherit;color:#fff;background:none;border:0;border-bottom:1px solid;padding:10px 0;min-height:44px;cursor:pointer}
+.pos{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px);gap:clamp(36px,8vw,128px);padding-block:clamp(72px,10vw,160px) clamp(56px,7vw,104px);align-items:center}
+.pos p{max-width:36em;margin-top:22px}
+.pos ul,.two ul,.job ul{padding-left:1.1em;margin-top:18px}
+li+li{margin-top:6px}
+li::marker{color:var(--sea)}
+.stack{color:var(--soft);font-size:16px}
+.slip{background:#fff;padding:26px 22px 30px;font:500 14px/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums;box-shadow:0 18px 40px -22px rgba(12,35,41,.5);transform:rotate(1.6deg);--n:9px;clip-path:none}
+.slip h3{font:inherit;font-weight:700;text-align:center;letter-spacing:0}
+.slip div{display:flex;justify-content:space-between;gap:12px}
+.slip hr{border:0;border-top:1px dashed #8b9696;margin:10px 0}
+.slip .t{font-weight:700;font-size:17px}
+.slip p{margin:0;text-align:center}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);border-top:1px solid var(--rule);margin-bottom:clamp(72px,9vw,136px)}
+.two>div{padding:36px clamp(20px,4vw,56px) 0 0}
+.two>div+div{border-left:1px solid var(--rule);padding:36px 0 0 clamp(20px,4vw,56px)}
+.two h3{font-size:clamp(27px,2.9vw,42px)}
+.two p{margin-top:14px;max-width:32em}
+.exp{background:#fff;padding-block:clamp(64px,8vw,120px)}
+.exp h2,.about h2{font-size:clamp(32px,3.8vw,56px)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px clamp(24px,5vw,72px);border-top:1px solid var(--rule);padding-block:30px;margin-top:0}
+.exp h2+.job{margin-top:40px}
+.job h3{font-size:24px;letter-spacing:-.01em;line-height:1.15}
+.job span{color:var(--soft);display:block;margin-top:8px}
+.job ul{margin-top:0}
+.about{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px clamp(32px,7vw,112px);padding-block:clamp(64px,8vw,112px)}
+dl{margin-top:30px;display:grid;grid-template-columns:auto 1fr;gap:12px 32px}
+dt{font-weight:600}
+.edu p{margin-top:22px}
+.edu h2+p{margin-top:30px}
+.edu span{color:var(--soft);display:block}
+.end{background:var(--sea);color:#fff;padding-block:clamp(64px,9vw,136px) 28px}
+.end h2{font-size:clamp(44px,8vw,120px);line-height:.95}
+.end .p{max-width:34em;margin-top:26px}
+.links{display:flex;flex-wrap:wrap;gap:8px 36px;margin-top:30px;font-size:clamp(20px,2vw,26px);font-weight:600}
+.links a{min-height:44px;display:inline-flex;align-items:center}
+.end :focus-visible{outline-color:#fff}
+footer{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;margin-top:clamp(64px,8vw,120px);padding-top:18px;border-top:1px solid rgba(255,255,255,.35);font-size:16px}
+@media(max-width:820px){
+.hero,.kite .top,.pos,.two,.job,.about{grid-template-columns:minmax(0,1fr)}
+.hero figure{max-width:420px}
+.two>div{padding-right:0;padding-bottom:36px}
+.two>div+div{border-left:0;border-top:1px solid var(--rule);padding-left:0}
+.slip{max-width:350px;width:100%;margin-inline:auto}
+nav{gap:0 22px}nav .me{width:100%}
+}
+@media(max-width:480px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav aria-label="Main"><a class="me" href="#top">Md Faysal Mondal</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="Md-Faysal-Mondal-CV.pdf">CV (PDF)</a></nav>
+</header>
+<main id="top">
+<section class="wrap hero">
+<div>
+<h1>I build software, then help people find it.</h1>
+<p class="lead">I'm Faysal, a full-stack and mobile app developer in Bangladesh. I make SaaS products, Flutter apps and Telegram bots, and I run the Google and Meta ads that bring users to them. About four years in, for clients and on my own products.</p>
+<div class="act"><a class="btn" href="#contact">Talk about a project</a><a href="Md-Faysal-Mondal-CV.pdf">Download my CV</a></div>
+</div>
+<figure><img src="faysal.jpg" width="880" height="1100" alt="Faysal in a navy blazer and sunglasses, looking out over a calm green sea"><figcaption>Open to remote roles and freelance projects.</figcaption></figure>
+</section>
+
+<section class="kite" id="work">
+<div class="wrap">
+<div class="top"><h2>DownKite never waits for the last&nbsp;slow&nbsp;part.</h2>
+<div><p>My download manager for Windows and macOS. It splits a file into up to 32 connections. When one finishes early, it goes back and helps the slowest. I designed and built the desktop app, the Chrome extension and the website.</p><p style="margin-top:14px"><a href="https://downkite.com">See it at downkite.com</a></p></div></div>
+<div id="parts" role="img" aria-label="Animation of 32 download connections filling up, with finished ones helping the slowest"></div>
+<div class="read"><span id="stat" aria-hidden="true">32 connections</span><span>White bars are being helped by a finished connection.</span><button type="button" id="again">Run it again</button></div>
+</div>
+</section>
+
+<section class="wrap pos">
+<div><h2>SmartPOS runs a shop, a pharmacy or a&nbsp;restaurant.</h2>
+<p>One SaaS system, many separate businesses. Pick the type at sign-up and you only see the screens and rules that business needs.</p>
+<ul><li>Barcode sales, split payments, customer credit, returns and cash register shifts</li><li>Batch and expiry tracking, with the earliest-expiring stock sold first</li><li>Table orders, a kitchen display and recipe-based stock for restaurants</li><li>Six staff roles, multiple branches and an audit log</li></ul>
+<p class="stack">Node.js, Express, React, PostgreSQL, Tailwind CSS, Docker</p></div>
+<div class="slip" role="img" aria-label="Sample SmartPOS receipt with a bill split between cash and bKash"><h3>SAMPLE RECEIPT</h3><p>Cashier 02 · Counter 1</p><hr><div><span>Miniket rice 5 kg</span><span>390</span></div><div><span>Soybean oil 1 L</span><span>190</span></div><div><span>Potato 1.250 kg</span><span>50</span></div><div><span>Eggs × 12</span><span>150</span></div><hr><div><span>Subtotal</span><span>780</span></div><div><span>Discount</span><span>-30</span></div><div class="t"><span>Total</span><span>৳750</span></div><hr><div><span>bKash</span><span>500</span></div><div><span>Cash</span><span>250</span></div><hr><p>Paid two ways, one bill.</p></div>
+</section>
+
+<section class="wrap"><div class="two">
+<div><h3>humanfy AI</h3><p>An AI writing app for Android, live on Google Play. It scores how likely a text or PDF is to be AI-generated, rewrites it in four styles, and gives essay feedback on grammar and structure.</p><p><a href="https://play.google.com/store/apps/details?id=com.humanfy.humanfy_ai">Open on Google Play</a></p></div>
+<div><h3>Mediary</h3><p>An offline medicine tracker in English and Bangla, built with Flutter. Reminders, low-stock warnings, prescriptions and reports, all kept on the phone.</p><p><a href="https://github.com/binshefat/medtracker">Read the code on GitHub</a></p></div>
+</div></section>
+
+<section class="exp" id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="job"><h3>Full-Stack Developer<span style="font:400 17px/1.4 'Instrument Sans',sans-serif">Self-employed, June 2026 to now</span></h3><ul><li>Build client apps, web platforms and internal tools</li><li>Built a client portal with Stripe subscriptions, one-time payments and usage-based billing</li><li>Designed a developer API for license validation, entitlements and usage metering</li><li>Run managed hosting and DevOps for client projects</li></ul></div>
+<div class="job"><h3>Flutter &amp; Android Developer<span style="font:400 17px/1.4 'Instrument Sans',sans-serif">Freelance, March 2022 to now</span></h3><ul><li>Turn client ideas and UI designs into production-ready Flutter apps</li><li>Integrate REST APIs, Firebase authentication, databases and push notifications</li><li>Handle releases, updates and ongoing maintenance</li></ul></div>
+<div class="job"><h3>Performance Marketing<span style="font:400 17px/1.4 'Instrument Sans',sans-serif">Self-employed, own businesses and clients</span></h3><ul><li>Run Google Ads and Meta Ads campaigns</li><li>Set up GA4, Google Tag Manager, Meta Pixel and conversion tracking</li><li>Handle SEO, campaign management and client communication</li></ul></div>
+</div></section>
+
+<section class="wrap about">
+<div><h2>What I work with</h2><dl><dt>Mobile</dt><dd>Flutter, Dart, Kotlin, Android, iOS, iPadOS</dd><dt>Frontend</dt><dd>HTML, CSS, JavaScript, React</dd><dt>Backend</dt><dd>Node.js, Python, MySQL, REST APIs, Firebase, Stripe</dd><dt>Server</dt><dd>Ubuntu, VPS, Nginx</dd><dt>Marketing</dt><dd>Google Ads, Meta Ads, SEO</dd><dt>Analytics</dt><dd>GA4, Google Tag Manager, Meta Pixel, SQL, Excel</dd><dt>Languages</dt><dd>Bangla, English, Hindi</dd></dl></div>
+<div class="edu"><h2>Education</h2><p><strong>B.Tech, Computer Science &amp; Engineering</strong><span>I.K. Gujral Punjab Technical University, 2021 to 2025</span></p><p><strong>Higher Secondary Certificate</strong><span>Govt. Shah Abdur Rouf College, 2020</span></p><p><strong>Secondary School Certificate</strong><span>Pirganj Govt. High School, 2018</span></p></div>
+</section>
+</main>
+
+<section class="end" id="contact"><div class="wrap">
+<h2>Tell me what you need built.</h2>
+<p class="p">A few lines are enough: what it should do, who it is for, and when you need it. Telegram is the quickest way to reach me.</p>
+<div class="links"><a href="https://t.me/faysal041">Telegram @faysal041</a><a href="https://www.linkedin.com/in/faysal-mondal">LinkedIn</a><a href="https://github.com/binshefat">GitHub</a><a href="Md-Faysal-Mondal-CV.pdf">CV (PDF)</a></div>
+<footer><span>© 2026 Md Faysal Mondal</span><span id="clock">Bangladesh, UTC+6</span></footer>
+</div></section>
+<script>
+(function(){
+var box=document.getElementById('parts'),stat=document.getElementById('stat'),N=32,p=[],raf,last,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+for(var i=0;i<N;i++){var c=document.createElement('i');c.appendChild(document.createElement('b'));box.appendChild(c)}
+var el=box.children;
+function start(){cancelAnimationFrame(raf);p=[];for(var i=0;i<N;i++)p.push({d:0,s:.09+Math.pow(Math.random(),1.6)*.3,h:0,f:0});last=0;still?paint(p.map(function(x,i){x.d=.35+((i*7)%11)/17;return x})):raf=requestAnimationFrame(tick)}
+function paint(){var t=0,o=0;p.forEach(function(x,i){el[i].firstChild.style.height=(x.d*100)+'%';el[i].className=x.h&&x.d<1?'help':'';t+=x.d;if(x.d<1)o++});stat.textContent=Math.round(t/N*100)+'% done, '+o+' of 32 parts left';return o}
+function tick(now){var dt=last?Math.min((now-last)/1000,.05):0;last=now;
+p.forEach(function(x){if(x.d<1){x.d=Math.min(1,x.d+x.s*(1+x.h)*dt)}
+if(x.d>=1&&!x.f){x.f=1;var w=null;p.forEach(function(y){if(y.d<1&&(!w||(1-y.d)/(y.s*(1+y.h))>(1-w.d)/(w.s*(1+w.h))))w=y});if(w)w.h+=1}});
+if(paint())raf=requestAnimationFrame(tick)}
+document.getElementById('again').onclick=start;
+if('IntersectionObserver'in window&&!still){p=[];for(var j=0;j<N;j++)p.push({d:0,s:0,h:0,f:0});var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();start()}},{threshold:.4});io.observe(box)}else start();
+var k=document.getElementById('clock');function clock(){k.textContent='Bangladesh, UTC+6. It is '+new Date().toLocaleTimeString('en-US',{timeZone:'Asia/Dhaka',hour:'numeric',minute:'2-digit'})+' for me right now.'}clock();setInterval(clock,20000);
+})();
+</script>
+</body>
+</html>
