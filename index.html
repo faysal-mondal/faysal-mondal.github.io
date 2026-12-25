@@ -64,6 +64,7 @@ li::marker{color:var(--sea)}
 .two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);border-top:1px solid var(--rule);margin-bottom:clamp(72px,9vw,136px)}
 .two>div{padding:36px clamp(20px,4vw,56px) 0 0}
 .two>div+div{border-left:1px solid var(--rule);padding:36px 0 0 clamp(20px,4vw,56px)}
+.two>div+div+div{grid-column:1/-1;border-left:0;border-top:1px solid var(--rule);margin-top:36px;padding-left:0}
 .two h3{font-size:clamp(27px,2.9vw,42px)}
 .two p{margin-top:14px;max-width:32em}
 .exp{background:#fff;padding-block:clamp(64px,8vw,120px)}
@@ -90,7 +91,8 @@ footer{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;ma
 .hero,.kite .top,.pos,.two,.job,.about{grid-template-columns:minmax(0,1fr)}
 .hero figure{max-width:420px}
 .two>div{padding-right:0;padding-bottom:36px}
-.two>div+div{border-left:0;border-top:1px solid var(--rule);padding-left:0}
+.two>div+div{border-left:0;border-top:1px solid var(--rule);padding-left:0;padding-bottom:36px}
+.two>div+div+div{margin-top:0}
 .slip{max-width:350px;width:100%;margin-inline:auto}
 nav{gap:0 22px}nav .me{width:100%}
 }
@@ -132,6 +134,7 @@ nav{gap:0 22px}nav .me{width:100%}
 <section class="wrap"><div class="two">
 <div><h3>humanfy AI</h3><p>An AI writing app for Android, live on Google Play. It scores how likely a text or PDF is to be AI-generated, rewrites it in four styles, and gives essay feedback on grammar and structure.</p><p><a href="https://play.google.com/store/apps/details?id=com.humanfy.humanfy_ai">Open on Google Play</a></p></div>
 <div><h3>Mediary</h3><p>An offline medicine tracker in English and Bangla, built with Flutter. Reminders, low-stock warnings, prescriptions and reports, all kept on the phone.</p><p><a href="https://github.com/faysal-mondal/medtracker">Read the code on GitHub</a></p></div>
+<div><h3>Pharmacy inventory analysis</h3><p>A data analysis project in SQL and Python, on simulated data. It measures what expired stock and empty shelves cost, then tests a better ordering rule on six months it had never seen.</p><p><a href="https://github.com/faysal-mondal/pharmacy-inventory-analysis">See the analysis on GitHub</a></p></div>
 </div></section>
 
 <section class="exp" id="experience"><div class="wrap">
